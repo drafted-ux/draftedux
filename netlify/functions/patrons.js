@@ -38,9 +38,8 @@ const PATREON_API_BASE = 'https://www.patreon.com/api/oauth2/v2';
 // — so a tier rename on Patreon's side degrades gracefully instead of
 // disappearing.
 const KNOWN_TIER_ORDER = [
-  'Infrastructure Backer',
-  'Visionary Partner',
-  'Buy the Dev a Coffee',
+  'Sketch',
+  'Portfolio'
 ];
 
 async function patreonFetch(path, token) {
