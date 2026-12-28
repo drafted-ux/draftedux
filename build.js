@@ -85,8 +85,8 @@ function getConfig() {
 
   return {
     // No trailing slash — templates add "/" themselves where needed.
-    siteUrl: (siteUrl || 'https://drafted-ux.netlify.app').replace(/\/+$/, ''),
-    patreonUrl: patreonUrl || 'https://www.patreon.com/YOUR_PAGE',
+    siteUrl: (siteUrl || 'https://draftedux.netlify.app').replace(/\/+$/, ''),
+    patreonUrl: patreonUrl || 'https://www.patreon.com/cw/draftedux',
     contactEmail: contactEmail || 'hello@example.com'
   };
 }
