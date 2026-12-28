@@ -13,7 +13,7 @@
   functions = "netlify/functions"
 
 [build.environment]
-  NODE_VERSION = "20"
+  NODE_VERSION = "22"
   # build.js intentionally writes these three values into the built HTML
   # (canonical/OG tags, Patreon link, mailto link). Netlify's secrets
   # scanner would otherwise fail the deploy for finding env var values in

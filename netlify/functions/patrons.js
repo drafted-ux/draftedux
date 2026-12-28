@@ -32,14 +32,14 @@
 
 const PATREON_API_BASE = 'https://www.patreon.com/api/oauth2/v2';
 
-// The three known tiers, in the order they should display. Any tier
+// The known tiers, in the order they should display. Any tier
 // name Patreon returns that doesn't match one of these still gets
 // shown (grouped under its own heading) rather than silently dropped
 // — so a tier rename on Patreon's side degrades gracefully instead of
 // disappearing.
 const KNOWN_TIER_ORDER = [
+  'Portfolio',
   'Sketch',
-  'Portfolio'
 ];
 
 async function patreonFetch(path, token) {

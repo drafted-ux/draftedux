@@ -2,9 +2,8 @@
   'use strict';
 
   const KNOWN_TIERS = [
-    'Infrastructure Backer',
-    'Visionary Partner',
-    'Buy the Dev a Coffee',
+    'Portfolio',
+    'Sketch',
   ];
 
   function escapeHtml(str) {

@@ -44,6 +44,7 @@ const ENTRIES = [
   '404.html',
   'index.html',
   'supporters.html',
+  'analytics.html',
   'css',
   'js',
   'img',
